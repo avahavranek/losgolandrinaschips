@@ -1,0 +1,82 @@
+body {
+    background-color: #FDFBF7;
+    color: #2D2621;
+    font-family: 'Montserrat', sans-serif;
+    margin: 0;
+}
+
+h1, h2, .logo {
+    font-family: 'Fraunces', serif;
+}
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    padding: 30px 5%;
+    align-items: center;
+}
+
+.logo {
+    font-size: 1.5rem;
+    letter-spacing: 2px;
+    color: #8B4513; /* Terracotta */
+}
+
+.hero {
+    height: 70vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    background: #F4ECE1; /* Placeholder for a big chip photo */
+    margin: 0 5%;
+    border-radius: 20px;
+}
+
+.hero h1 {
+    font-size: 4rem;
+    margin-bottom: 10px;
+}
+
+.cta-button {
+    background-color: #4A5D4E; /* Agave Green */
+    color: white;
+    padding: 15px 40px;
+    text-decoration: none;
+    border-radius: 50px;
+    font-weight: bold;
+    display: inline-block;
+    margin-top: 20px;
+}
+
+.product-grid {
+    display: flex;
+    justify-content: space-around;
+    padding: 100px 10%;
+}
+
+.product-card {
+    text-align: center;
+    width: 30%;
+}
+
+.chip-image-placeholder {
+    background-color: #EAE0D5;
+    height: 350px;
+    border-radius: 15px;
+    margin-bottom: 20px;
+}
+
+.add-to-cart {
+    background: transparent;
+    border: 2px solid #2D2621;
+    padding: 10px 25px;
+    cursor: pointer;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.add-to-cart:hover {
+    background: #2D2621;
+    color: white;
+}
